@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://5fneicj2w002"]
 
+[ext_resource type="Script" uid="uid://20rp4jtjat5r" path="res://scripts/game_manager.gd" id="1_gee14"]
 [ext_resource type="PackedScene" uid="uid://b3hjlgmu1lcvb" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://ditw1lnyofnh" path="res://assets/sprites/world_tileset.png" id="2_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://dqa01xdajdmpt" path="res://scenes/platform.tscn" id="3_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://4y0iag1d8ktc" path="res://scenes/coin.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://btvetxn3a0nfn" path="res://scenes/killzone.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://60srmp8f1guv" path="res://scenes/slime.tscn" id="6_p57ef"]
+[ext_resource type="FontFile" uid="uid://v7i6g165fqcf" path="res://assets/fonts/PixelOperator8.ttf" id="8_0tnpc"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("2_yqjtg")
@@ -179,6 +181,19 @@ _data = {
 }
 
 [node name="Game" type="Node2D" unique_id=852170997]
+
+[node name="GameManager" type="Node" parent="." unique_id=1944105412]
+unique_name_in_owner = true
+script = ExtResource("1_gee14")
+
+[node name="Label" type="Label" parent="GameManager" unique_id=284230994]
+offset_left = -125.0
+offset_top = 21.0
+offset_right = -39.0
+offset_bottom = 37.0
+theme_override_fonts/font = ExtResource("8_0tnpc")
+theme_override_font_sizes/font_size = 8
+text = "Space to jump"
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1715656985]
 tile_set = SubResource("TileSet_7gtnu")
